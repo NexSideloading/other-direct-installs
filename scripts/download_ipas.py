@@ -19,6 +19,7 @@ IPA_SOURCES = {
     "NexStore": "https://github.com/NexSideloading/NexStore/releases/latest/download/NexStore.ipa",
     "SideInstaller": "https://github.com/FrizzleM/SideInstaller/releases/latest/download/SideInstaller.ipa",
     "iRAM+": "https://github.com/NovaDev404/iRAM-Plus/releases/latest/download/iRAM-Plus.ipa",
+    "FastSign": "https://fastsign.dev/ios/FastSign.ipa",
 }
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
