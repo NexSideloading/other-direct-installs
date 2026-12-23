@@ -19,5 +19,12 @@
     "etag": "\"0x8DF5B21A210013E\"",
     "last_modified": "Wed, 16 Dec 2026 03:06:52 GMT",
     "content_length": "4678509"
+  },
+  "FastSign": {
+    "hash": "c4a065854c03c7fbd55d3c8024ef6f53b70ac65cb6c85ed1cb5f011ca5b22974",
+    "last_updated": "1798067186.8957052",
+    "etag": "\"1a15f1a5af0364197280fc6a649c17ac\"",
+    "last_modified": null,
+    "content_length": "5402638"
   }
 }
