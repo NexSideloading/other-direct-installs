@@ -385,130 +385,130 @@
   },
   "FastSign": {
     "20": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Oct 2 12:12:27 2027 GMT",
       "cert_name": "Chengdu Railway Bureau",
-      "timestamp": "1798067202.054761"
+      "timestamp": "1798090434.8346028"
     },
     "19": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Sep 6 11:40:12 2027 GMT",
       "cert_name": "Ecolab Inc (epiddev)",
-      "timestamp": "1798067202.5307622"
+      "timestamp": "1798090435.388595"
     },
     "18": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jul 30 13:49:26 2027 GMT",
       "cert_name": "Ecolab Inc (epidqa)",
-      "timestamp": "1798067203.0107636"
+      "timestamp": "1798090435.9325874"
     },
     "17": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jul 1 05:18:07 2027 GMT",
       "cert_name": "NongHyup Agribusiness Group Inc",
-      "timestamp": "1798067203.5027652"
+      "timestamp": "1798090436.4745798"
     },
     "16": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jun 29 03:14:07 2027 GMT",
       "cert_name": "Ecolab Inc (epid2026)",
-      "timestamp": "1798067204.0067668"
+      "timestamp": "1798090437.0165725"
     },
     "15": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jun 23 08:49:44 2027 GMT",
       "cert_name": "Jiangsu Simcere Pharmaceutical Co.,Ltd (workone)",
-      "timestamp": "1798067204.5067682"
+      "timestamp": "1798090437.553565"
     },
     "14": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jun 23 08:49:28 2027 GMT",
       "cert_name": "Jiangsu Simcere Pharmaceutical Co.,Ltd (worktwo)",
-      "timestamp": "1798067205.0077698"
+      "timestamp": "1798090438.1015573"
     },
     "13": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jun 13 11:29:31 2027 GMT",
       "cert_name": "Moving Increasingly Interconnected Technology Co., Ltd (comoaddw)",
-      "timestamp": "1798067205.5187712"
+      "timestamp": "1798090438.695549"
     },
     "12": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jun 13 11:25:07 2027 GMT",
       "cert_name": "Moving Increasingly Interconnected Technology Co., Ltd (com.oa11)",
-      "timestamp": "1798067206.0217729"
+      "timestamp": "1798090439.2385414"
     },
     "11": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "May 5 04:09:18 2027 GMT",
       "cert_name": "China Telecom Corporation Limited (XC com ctq qmc yiban inde)",
-      "timestamp": "1798067206.5327747"
+      "timestamp": "1798090439.774534"
     },
     "10": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "May 4 05:56:26 2027 GMT",
       "cert_name": "HSBC Bank plc",
-      "timestamp": "1798067207.0377765"
+      "timestamp": "1798090440.3195264"
     },
     "9": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Apr 23 08:44:02 2027 GMT",
       "cert_name": "China Telecom Corporation Limited (XC com ctq qmc yiban product)",
-      "timestamp": "1798067207.5377784"
+      "timestamp": "1798090440.8755188"
     },
     "8": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Apr 23 08:41:58 2027 GMT",
       "cert_name": "China Telecom Corporation Limited (XC com ctq qmc yiban p)",
-      "timestamp": "1798067208.0397794"
+      "timestamp": "1798090441.420511"
     },
     "7": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Feb 19 04:09:48 2027 GMT",
       "cert_name": "XL AXIATA, PT TBK",
-      "timestamp": "1798067208.5427804"
+      "timestamp": "1798090441.9695034"
     },
     "6": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Feb 9 01:15:30 2027 GMT",
       "cert_name": "RAKUTEN SECURITIES,INC. (shisankeisei Pushnotification)",
-      "timestamp": "1798067209.0517814"
+      "timestamp": "1798090442.5214958"
     },
     "5": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jan 26 22:25:33 2027 GMT",
       "cert_name": "National Oilwell Varco, Inc (WB Carbon)",
-      "timestamp": "1798067209.5517826"
+      "timestamp": "1798090443.083488"
     },
     "4": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jan 26 22:23:53 2027 GMT",
       "cert_name": "National Oilwell Varco, Inc (Carbon LAM)",
-      "timestamp": "1798067210.0517836"
+      "timestamp": "1798090443.6464803"
     },
     "3": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jan 25 03:08:12 2027 GMT",
       "cert_name": "Viet Nam Rubber Group Limited (XC iOS demoss5)",
-      "timestamp": "1798067210.5517848"
+      "timestamp": "1798090444.1974738"
     },
     "2": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jan 25 03:07:51 2027 GMT",
       "cert_name": "Viet Nam Rubber Group Limited (XC iOS demo4)",
-      "timestamp": "1798067211.0517857"
+      "timestamp": "1798090444.7454672"
     },
     "1": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jan 25 03:07:30 2027 GMT",
       "cert_name": "Viet Nam Rubber Group Limited (XC iOS demo3)",
-      "timestamp": "1798067211.5567868"
+      "timestamp": "1798090445.2954607"
     },
     "21": {
-      "ipa_hash": "1.3",
+      "ipa_hash": "1.3.2",
       "cert_version": "Jan 19 04:35:19 2027 GMT",
       "cert_name": "Yonsei Medical Center",
-      "timestamp": "1798067212.146788"
+      "timestamp": "1798090445.840454"
     }
   }
 }
