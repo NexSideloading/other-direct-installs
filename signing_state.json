@@ -143,6 +143,12 @@
       "cert_version": "Oct 2 12:12:27 2027 GMT",
       "cert_name": "Chengdu Railway Bureau",
       "timestamp": "1798695921.1207895"
+    },
+    "25": {
+      "ipa_hash": "1.2.0",
+      "cert_version": "Mar 1 08:38:28 2027 GMT",
+      "cert_name": "The Saudi British Bank",
+      "timestamp": "1798761424.4815946"
     }
   },
   "iRAM+": {
@@ -289,6 +295,12 @@
       "cert_version": "Oct 2 12:12:27 2027 GMT",
       "cert_name": "Chengdu Railway Bureau",
       "timestamp": "1798695928.533422"
+    },
+    "25": {
+      "ipa_hash": "1.3.2",
+      "cert_version": "Mar 1 08:38:28 2027 GMT",
+      "cert_name": "The Saudi British Bank",
+      "timestamp": "1798761425.1625865"
     }
   },
   "SideInstaller": {
@@ -435,6 +447,12 @@
       "cert_version": "Oct 2 12:12:27 2027 GMT",
       "cert_name": "Chengdu Railway Bureau",
       "timestamp": "1798695891.7652347"
+    },
+    "25": {
+      "ipa_hash": "2.7.4",
+      "cert_version": "Mar 1 08:38:28 2027 GMT",
+      "cert_name": "The Saudi British Bank",
+      "timestamp": "1798761429.4065363"
     }
   },
   "FastSign": {
@@ -581,6 +599,12 @@
       "cert_version": "Oct 2 12:12:27 2027 GMT",
       "cert_name": "Chengdu Railway Bureau",
       "timestamp": "1798695941.138797"
+    },
+    "25": {
+      "ipa_hash": "1.4.1",
+      "cert_version": "Mar 1 08:38:28 2027 GMT",
+      "cert_name": "The Saudi British Bank",
+      "timestamp": "1798761426.3405726"
     }
   }
 }
